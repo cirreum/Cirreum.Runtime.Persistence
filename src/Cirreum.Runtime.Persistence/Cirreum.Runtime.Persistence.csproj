@@ -6,10 +6,10 @@
 	</PropertyGroup>
 
 	<ItemGroup>
-		<PackageReference Include="Cirreum.Persistence.Azure" Version="4.0.12" />
-		<PackageReference Include="Cirreum.Persistence.SQLite" Version="1.0.48" />
-		<PackageReference Include="Cirreum.Persistence.SqlServer" Version="1.1.8" />
-		<PackageReference Include="Cirreum.Runtime.ServiceProvider" Version="1.0.25" />
+		<PackageReference Include="Cirreum.Persistence.Azure" Version="4.0.14" />
+		<PackageReference Include="Cirreum.Persistence.SQLite" Version="1.0.49" />
+		<PackageReference Include="Cirreum.Persistence.SqlServer" Version="1.1.9" />
+		<PackageReference Include="Cirreum.Runtime.ServiceProvider" Version="1.0.26" />
 	</ItemGroup>
 
 </Project>
