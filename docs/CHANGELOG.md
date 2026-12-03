@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Updated
+
+- Re-pinned **`Cirreum.Persistence.Azure`** to 4.1.0: entity `ttl` is now persisted, container time-to-live is set when a container is auto-created, and entity types sharing a container must declare the same container settings. See that package's 4.1.0 release notes before upgrading an app with auto-creation enabled.
+
 ## [1.0.66] - 2026-11-29
 
 ### Updated
