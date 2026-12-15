@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.0.1] - 2026-12-14
+
 ### Updated
 
 - Updated `Cirreum.Persistence.Azure` to 4.3.0, in which index attributes declare an indexing policy
