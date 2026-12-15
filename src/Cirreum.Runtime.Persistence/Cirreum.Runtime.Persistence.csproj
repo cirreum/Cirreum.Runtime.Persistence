@@ -6,7 +6,7 @@
 	</PropertyGroup>
 
 	<ItemGroup>
-		<PackageReference Include="Cirreum.Persistence.Azure" Version="4.2.0" />
+		<PackageReference Include="Cirreum.Persistence.Azure" Version="4.3.0" />
 		<PackageReference Include="Cirreum.Persistence.SQLite" Version="1.0.50" />
 		<PackageReference Include="Cirreum.Persistence.SqlServer" Version="1.1.10" />
 		<PackageReference Include="Cirreum.Runtime.ServiceProvider" Version="1.0.27" />
