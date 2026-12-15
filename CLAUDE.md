@@ -42,7 +42,7 @@ This is a .NET 10.0 runtime extension library that provides persistence configur
 
 ### Development Patterns
 
-1. **Namespace Convention**: Place extension methods in `Microsoft.AspNetCore.Hosting` namespace for seamless integration
+1. **Namespace Convention**: Place extension methods in the `Cirreum.Runtime` namespace, which an application already imports for `DomainApplication`
 2. **Service Registration**: Use `RegisterServiceProvider<>()` pattern with registrar, settings, and health check types
 3. **Duplicate Prevention**: Use marker types with `IsMarkerTypeRegistered<>()` to prevent duplicate service registration
 4. **Code Style**: Tabs for indentation, `this.` prefix for instance members (see .editorconfig)
